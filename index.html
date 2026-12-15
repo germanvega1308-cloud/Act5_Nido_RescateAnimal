@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nido Animal | Biblioteca UI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="skip" href="#contenido">Saltar al contenido</a>
+    <aside class="sidebar">
+        <a class="brand" href="#contenido"><span class="brand-mark" aria-hidden="true">N</span><span>Nido<span class="brand-small">ANIMAL / UI KIT</span></span></a>
+        <nav aria-label="Componentes">
+            <p class="nav-title">EXPLORAR</p>
+            <a href="#atencion">01 &nbsp; Casos de atención</a>
+            <a href="#registro">02 &nbsp; Ficha de ingreso</a>
+            <a href="#acciones">03 &nbsp; Acciones</a>
+            <a href="#identidad">04 &nbsp; Identidad visual</a>
+        </nav>
+        <div class="sidebar-note"><strong>Diseñado para cuidar.</strong><p>Componentes reutilizables · HTML y CSS3</p></div>
+    </aside>
+    <main id="contenido" class="workspace">
+        <header class="topline"><span>RECURSOS / BIBLIOTECA VISUAL</span><span class="version">EDICIÓN 01</span></header>
+        <section class="intro">
+            <div><p class="eyebrow">SISTEMA DE RESCATE Y ADOPCIÓN</p><h1>El cuidado<br>empieza aquí<span>.</span></h1><p>Un lenguaje visual para organizar ingresos, priorizar casos y acompañar cada recuperación.</p></div>
+            <div class="intro-art" aria-hidden="true"><svg viewBox="0 0 250 190"><path d="M19 120 L125 35 L231 120 V177 H19Z" fill="#ebcbb3"/><path d="M9 120 L125 22 L241 120" stroke="#7b3727" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M87 177 V139 A38 38 0 0 1 163 139 V177" fill="#7b3727"/><circle cx="104" cy="100" r="10" fill="#7b3727"/><circle cx="146" cy="100" r="10" fill="#7b3727"/><path d="M125 134 C92 114 112 93 125 108 C138 93 158 114 125 134Z" fill="#7b3727"/></svg></div>
+        </section>
+        <section id="atencion" aria-labelledby="cases-title">
+            <div class="section-heading"><div><p class="eyebrow">01 / TARJETAS Y BADGES</p><h2 id="cases-title">Bandeja de atención</h2></div><span class="muted">3 casos de ejemplo</span></div>
+            <div class="case-list">
+                <article class="card"><div class="avatar" aria-hidden="true">01</div><div class="case-info"><h3>Canela</h3><p>Canina · 2 años · N-014</p></div><div class="case-detail"><strong>Evaluación inicial</strong><p>Revisión veterinaria</p></div><span class="badge badge-high">Alta</span></article>
+                <article class="card"><div class="avatar" aria-hidden="true">02</div><div class="case-info"><h3>Simón</h3><p>Felino · 1 año · N-015</p></div><div class="case-detail"><strong>En recuperación</strong><p>Seguimiento de cuidados</p></div><span class="badge badge-medium">Media</span></article>
+                <article class="card"><div class="avatar" aria-hidden="true">03</div><div class="case-info"><h3>Mora</h3><p>Canina · 4 años · N-016</p></div><div class="case-detail"><strong>Listo para adopción</strong><p>Revisión completada</p></div><span class="badge badge-low">Baja</span></article>
+            </div>
+        </section>
+        <div class="work-grid">
+            <section id="registro" class="panel" aria-labelledby="form-title">
+                <p class="eyebrow">02 / CONTROLES</p><h2 id="form-title">Ficha de ingreso</h2><p class="muted">Campos requeridos marcados con *.</p>
+                <form action="index.html#registro" method="get">
+                    <div class="fields">
+                        <div class="field"><label for="animal">Nombre del animal *</label><input id="animal" name="animal" required placeholder="Ej. Canela"></div>
+                        <div class="field"><label for="species">Especie *</label><select id="species" name="species" required><option value="">Seleccionar</option><option>Canina</option><option>Felina</option><option>Otra</option></select></div>
+                        <div class="field"><label for="priority">Prioridad *</label><select id="priority" name="priority" required><option value="">Seleccionar</option><option>Alta</option><option>Media</option><option>Baja</option></select></div>
+                        <div class="field"><label for="area">Sector del rescate</label><input id="area" name="area" placeholder="Ej. Barrio Central"></div>
+                    </div>
+                    <div class="actions"><button class="btn btn-primary" type="submit">Registrar ficha</button><button class="btn btn-secondary" type="reset">Restablecer</button></div>
+                    <p class="form-note">Demostración local: valida los campos y envía una consulta GET; no almacena registros.</p>
+                </form>
+            </section>
+            <section id="acciones" class="panel" aria-labelledby="actions-title">
+                <p class="eyebrow">03 / BOTONES</p><h2 id="actions-title">Jerarquía de acciones</h2>
+                <div class="action-sample"><button type="button" class="btn btn-primary">Confirmar</button><p>Acción principal</p></div>
+                <div class="action-sample"><button type="button" class="btn btn-secondary">Volver</button><p>Acción secundaria</p></div>
+                <div class="action-sample"><button type="button" class="btn btn-danger">Descartar</button><p>Acción de peligro (muestra)</p></div>
+            </section>
+        </div>
+        <section id="identidad" class="palette-section" aria-labelledby="palette-title"><p class="eyebrow">04 / VARIABLES CSS</p><h2 id="palette-title">Identidad de Nido</h2><div class="swatches"><div><span class="swatch primary"></span><strong>Primario</strong><code>#873C2A</code></div><div><span class="swatch secondary"></span><strong>Secundario</strong><code>#F3E4D5</code></div><div><span class="swatch success"></span><strong>Éxito</strong><code>#35634D</code></div><div><span class="swatch error"></span><strong>Error</strong><code>#A1263D</code></div><div><span class="swatch warning"></span><strong>Advertencia</strong><code>#81500B</code></div></div></section>
+        <footer>NIDO ANIMAL &nbsp; / &nbsp; Biblioteca de componentes · Datos de demostración</footer>
+    </main>
+</body>
+</html>
